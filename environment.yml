@@ -1,0 +1,44 @@
+name: methylation
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  # Python core
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+
+  # Genomics tools
+  - pybigwig
+  - deeptools
+  - pyranges
+  - pybedtools
+  - bedtools
+  - pysam
+
+  # Visualization
+  - matplotlib
+  - seaborn
+  - plotly
+
+  # Jupyter
+  - jupyterlab
+  - ipywidgets
+
+  # R and R packages (optional - uncomment if needed)
+  # - r-base=4.3
+  # - r-ggplot2
+  # - r-dplyr
+  # - r-tidyr
+  # - r-mclust
+  # - r-corrplot
+  # - r-viridis
+  # - r-ggpubr
+  # - r-reshape2
+  # - r-effsize
+  # - r-pvclust
+  # - r-ggridges

@@ -1,0 +1,102 @@
+# ============================================================
+# Large data directories (TB-scale — never commit)
+# ============================================================
+download_Pille_bam/
+download_Pille_FASTA/
+download_Pille_gff/
+modkit_beds/
+modkit_beds_cpg/
+methylation_beds/
+assembly/
+downloads/
+annotations/
+FullYIGVtest/
+temp/
+
+# Third-party repo cloned in-tree
+pycoMeth/
+
+# ============================================================
+# Large/derived data files at root
+# ============================================================
+GD462.GeneQuantRPKM.50FN.samplename.resk10.txt
+GD660.GeneQuantCount.tsv
+E-GEUV-1.sdrf.txt
+142males_HGSVC_HPRC_CEPH_241125_150M-FOR_SHARING.nex
+*.bam
+*.bam.bai
+*.cram
+*.fa
+*.fa.gz
+*.fa.gz.fai
+*.fa.gz.gzi
+*.fasta
+*.fasta.gz
+*.bigwig
+*.bw
+*.bedMethyl
+*.bed.gz
+
+# ============================================================
+# EDA caches and outputs (regeneratable from code)
+# ============================================================
+EDA/*.csv.gz
+EDA/figures/
+EDA/cpg_islands/
+EDA/*.png
+EDA/*.csv
+
+# ============================================================
+# Jupytext: keep .ipynb (for humans), ignore paired .py twins in EDA/
+# (standalone .py scripts elsewhere are kept)
+# ============================================================
+EDA/*.py
+.ipynb_checkpoints/
+
+# ============================================================
+# Collaborator-specific scripts (contain Globus endpoint UUIDs
+# that shouldn't be shared publicly)
+# ============================================================
+download_Pille_bam.sh
+download_Pille_fasta.sh
+
+# ============================================================
+# Private stash (emails, chat dumps — kept locally, never pushed)
+# ============================================================
+.private/
+
+# ============================================================
+# Logs, scratch, editor cruft
+# ============================================================
+*.log
+log.txt
+temp.txt
+nohup.out
+.DS_Store
+*.swp
+*~
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+
+# ============================================================
+# Claude / tooling
+# ============================================================
+.claude/
+CLAUDE.md
+
+# ============================================================
+# Things to whitelist back in (un-ignore small reference files)
+# ============================================================
+!legend.tsv
+!ychrIDs.csv
+!ont_methylation_hprc_r2_v1.0.index.csv
+!coordinates/*.txt
+!coordinates/*.csv
+!QC_passed_IDs_from_collaborators/*.txt
